@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Sonification Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      text-align: center;
+    }
+    .sample {
+      margin-bottom: 30px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta a {
+      background: #007acc;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+    .cta a:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Weather Sonification Demo</h1>
+
+<p>
+This page presents sample audio generated from weather data.
+Please listen to the samples below and participate in the listening evaluation.
+</p>
+
+<!-- Sample 1 -->
+<div class="sample">
+  <h3>Sample 1: Rainy Weather</h3>
+  <p></p>
+  <audio controls>
+    <source src="data/evo/rainy_sample1.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<!-- Sample 2 -->
+<div class="sample">
+  <h3>Sample 2: Comfortable Weather</h3>
+  <p></p>
+  <audio controls>
+    <source src="data/evo/comfortable_07.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<!-- Sample 3 -->
+<div class="sample">
+  <h3>Sample 3: Snow Weather</h3>
+  <p></p>
+  <audio controls>
+    <source src="data/evo/snow_11.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<!-- Call to Action -->
+<div class="cta">
+  <p><strong>Please join the listening evaluation</strong></p>
+  <a href="https://forms.gle/Xg2nTtUF1WEiUegk7" target="_blank">
+    Go to Evaluation Form
+  </a>
+</div>
+
+</body>
+</html>
